@@ -1,4 +1,10 @@
-# Welcome to the ECVP2017Tutorial wiki!
+# Intro materials
 
-This is a walk through the tutorial
+Who am I
+
+What are your goals
+
+What is git??
+
+
 
